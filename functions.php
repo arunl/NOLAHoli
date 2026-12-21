@@ -1431,14 +1431,10 @@ function nolaholi_open_graph_meta_tags() {
     $og_url = $site_url;
     $og_image = '';
     
-    // Get custom logo or use a default image
-    $custom_logo_id = get_theme_mod('custom_logo');
-    if ($custom_logo_id) {
-        $logo_image = wp_get_attachment_image_src($custom_logo_id, 'full');
-        if ($logo_image) {
-            $og_image = $logo_image[0];
-        }
-    }
+    // Default share image: 1200x630 banner with the event title baked in
+    // (link previews in SMS/social apps show only the image, so text can't be overlaid with HTML/CSS).
+    // Bump ?v= when the image changes so apps that cache previews fetch the new one.
+    $og_image = get_template_directory_uri() . '/images/og-image-2027.jpg?v=1';
     
     // Customize based on page type
     if (is_front_page() || is_home()) {
@@ -1524,11 +1520,6 @@ function nolaholi_open_graph_meta_tags() {
         }
     }
     
-    // If no image found, use first image from images directory as fallback
-    if (empty($og_image)) {
-        $default_image = get_template_directory_uri() . '/images/celebration-photo-1.jpg';
-        $og_image = $default_image;
-    }
     
     // Get sponsor information for additional context
     $event_sponsor = nolaholi_get_first_event_sponsor();

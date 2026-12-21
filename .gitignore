@@ -49,3 +49,6 @@ vendor/
 
 # Allow .github directory for GitHub Actions
 !.github/
+.env
+
+tmp/
