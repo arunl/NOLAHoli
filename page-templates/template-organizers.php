@@ -1,7 +1,7 @@
 <?php
 /**
  * Template Name: Organizers
- * Template for the Organizers/Board of Directors page
+ * Template for the Organizers/Executive Committee page
  * 
  * @package NOLAHoli
  */
@@ -23,22 +23,23 @@ get_header();
     <section class="content-section bg-white">
         <div class="container">
             <div style="max-width: 900px; margin: 0 auto; text-align: center;">
-                <h2 class="section-title">Board of Directors</h2>
+                <h2 class="section-title">Executive Committee</h2>
                 <div class="section-divider"></div>
                 
                 <p style="font-size: 1.2rem; line-height: 2; color: var(--text-light); margin-bottom: 30px;">
-                    NOLA Holi is organized by a dedicated Board of Directors comprising community leaders, 
-                    volunteers, and passionate individuals who believe in the power of celebration to unite people. 
-                    Together, they work year-round to bring this vibrant festival to life.
+                    NOLA Holi is led by an Executive Committee of officers, community leaders, and volunteers 
+                    who believe in the power of celebration to unite people. Some committee members also serve 
+                    as Directors of the organization. Together, they work year-round to bring this vibrant 
+                    festival to life.
                 </p>
             </div>
         </div>
     </section>
     
-    <!-- Board Members -->
+    <!-- Executive Committee Members -->
     <section class="content-section bg-light">
         <div class="container">
-            <h2 class="section-title text-center">Meet Our Board</h2>
+            <h2 class="section-title text-center">Meet the Executive Committee</h2>
             <div class="section-divider"></div>
             
             <?php
@@ -81,7 +82,7 @@ get_header();
                     <?php endwhile; wp_reset_postdata(); ?>
                 </div>
             <?php else : ?>
-                <!-- Static Board Members if none added yet -->
+                <!-- Static Executive Committee members if none added yet -->
                 <div class="team-grid">
                     <div class="team-member">
                         <div class="member-photo" style="background: var(--mardi-gras-purple); display: flex; align-items: center; justify-content: center; font-size: 4rem; color: white;">
@@ -96,10 +97,10 @@ get_header();
                         </p>
                     </div>
                     
-                    <!-- Add more static board members as needed -->
+                    <!-- Add more static Executive Committee members as needed -->
                     <div style="grid-column: 1 / -1; text-align: center; padding: 40px 20px; background: var(--off-white); border-radius: 10px; margin-top: 20px;">
                         <p style="color: var(--text-light); font-size: 1.1rem; margin-bottom: 15px;">
-                            More board member profiles coming soon!
+                            More Executive Committee profiles coming soon!
                         </p>
                         <p style="color: var(--text-light); font-style: italic;">
                             Want to get involved in festival leadership? <a href="<?php echo esc_url(home_url('/contact/')); ?>" style="color: var(--mardi-gras-purple); font-weight: 600;">Contact us</a>
@@ -164,7 +165,7 @@ get_header();
             <h2 class="section-title text-center">Volunteer Committee Leaders</h2>
             <div class="section-divider"></div>
             <p style="text-align: center; max-width: 700px; margin: 20px auto 40px; font-size: 1.1rem; color: var(--text-light);">
-                In addition to our Board of Directors, NOLA Holi is supported by dedicated committee leaders 
+                In addition to our Executive Committee, NOLA Holi is supported by dedicated committee leaders 
                 who coordinate different aspects of the festival.
             </p>
             
