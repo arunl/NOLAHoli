@@ -1628,6 +1628,103 @@ function nolaholi_open_graph_meta_tags() {
 add_action('wp_head', 'nolaholi_open_graph_meta_tags');
 
 /**
+ * Tint mobile browser bars with the brand purple (--mardi-gras-purple in style.css)
+ */
+function nolaholi_theme_color_meta_tag() {
+    echo '<meta name="theme-color" content="#5E2B7A" />' . "\n";
+}
+add_action('wp_head', 'nolaholi_theme_color_meta_tag');
+
+/**
+ * Output schema.org Event structured data (JSON-LD) on the front page
+ * Built from the Event Information and Social Media settings in the Customizer.
+ * Nothing is printed unless Event Date is a valid date like "March 21, 2027",
+ * so search engines are never given a wrong date.
+ */
+function nolaholi_event_structured_data() {
+    if (!is_front_page()) {
+        return;
+    }
+    
+    $timezone = new DateTimeZone('America/Chicago');
+    $event_date = trim(get_theme_mod('nolaholi_event_date', ''));
+    $date = DateTime::createFromFormat('!F j, Y', $event_date, $timezone);
+    if (!$date || $date->format('F j, Y') !== $event_date) {
+        return;
+    }
+    
+    // Use exact times when Event Time looks like "10:00am-6pm"; otherwise give the date only
+    $start_date = $date->format('Y-m-d');
+    $end_date = '';
+    $event_time = get_theme_mod('nolaholi_event_time', 'TBD');
+    $time_pattern = '/^\s*(\d{1,2}(?::\d{2})?\s*[ap]m)\s*(?:-|–|to)\s*(\d{1,2}(?::\d{2})?\s*[ap]m)\s*$/iu';
+    if (preg_match($time_pattern, $event_time, $matches)) {
+        $start = date_create($start_date . ' ' . $matches[1], $timezone);
+        $end = date_create($start_date . ' ' . $matches[2], $timezone);
+        if ($start && $end && $end > $start) {
+            $start_date = $start->format('c');
+            $end_date = $end->format('c');
+        }
+    }
+    
+    // Only give the street address when the event is at the Aquarium
+    $location = get_theme_mod('nolaholi_location', 'Location TBD');
+    $address = array(
+        '@type'           => 'PostalAddress',
+        'addressLocality' => 'New Orleans',
+        'addressRegion'   => 'LA',
+        'addressCountry'  => 'US',
+    );
+    if (stripos($location, 'Aquarium') !== false) {
+        $address['streetAddress'] = '1 Canal St';
+        $address['postalCode'] = '70130';
+    }
+    
+    $organizer = array(
+        '@type' => 'Organization',
+        'name'  => 'NOLA Holi',
+        'url'   => home_url('/'),
+    );
+    $social_urls = array_values(array_filter(array(
+        get_theme_mod('nolaholi_facebook', ''),
+        get_theme_mod('nolaholi_instagram', ''),
+    )));
+    if ($social_urls) {
+        $organizer['sameAs'] = $social_urls;
+    }
+    
+    $event = array(
+        '@context'            => 'https://schema.org',
+        '@type'               => 'Event',
+        'name'                => 'NOLA Holi Festival ' . $date->format('Y'),
+        'description'         => sprintf(
+            'Join us for NOLA Holi on %s at %s. Experience the vibrant colors and joy of Holi in New Orleans!',
+            $event_date,
+            $location
+        ),
+        'startDate'           => $start_date,
+        'eventStatus'         => 'https://schema.org/EventScheduled',
+        'eventAttendanceMode' => 'https://schema.org/OfflineEventAttendanceMode',
+        'location'            => array(
+            '@type'   => 'Place',
+            'name'    => $location,
+            'address' => $address,
+        ),
+        'image'               => array(get_template_directory_uri() . '/images/og-image-2027.jpg'),
+        'url'                 => home_url('/'),
+        'organizer'           => $organizer,
+    );
+    if ($end_date) {
+        $event['endDate'] = $end_date;
+    }
+    
+    // JSON_HEX_TAG keeps a "</script>" in a setting from closing the script element early
+    $json = wp_json_encode($event, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
+    echo '<script type="application/ld+json">' . $json . '</script>' . "\n";
+}
+add_action('wp_head', 'nolaholi_event_structured_data');
+
+/**
  * ============================================================================
  * CONTACT FORM SECURITY & SPAM PROTECTION
  * ============================================================================

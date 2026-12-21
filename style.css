@@ -207,6 +207,7 @@ img {
 .site-title {
     font-size: 1.8rem;
     font-weight: 700;
+    line-height: 1.2;
     background: var(--gradient-festival);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
