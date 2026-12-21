@@ -150,14 +150,14 @@ get_header();
         </div>
     </section>
     
-    <!-- Board & Organizers Preview -->
+    <!-- Executive Committee & Organizers Preview -->
     <section class="content-section bg-purple">
         <div class="container">
             <h2 class="section-title text-center" style="color: white;">The People Behind the Magic</h2>
             <div class="section-divider"></div>
             
             <p style="max-width: 800px; margin: 20px auto 40px; text-align: center; font-size: 1.1rem; color: var(--off-white); line-height: 1.8;">
-                NOLA Holi is made possible by our dedicated Board of Directors and an incredible team of volunteers 
+                NOLA Holi is made possible by our dedicated Executive Committee and an incredible team of volunteers 
                 who work tirelessly to bring this festival to life each year. From planning to execution, it takes 
                 a village – and what a colorful village it is!
             </p>

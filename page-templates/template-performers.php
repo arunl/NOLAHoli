@@ -160,7 +160,7 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
                     <p style="color: var(--text-light); line-height: 1.8; font-size: 1.1rem; margin-bottom: 20px;">
                         Though we would love to have everyone who is interested perform, we are limited by the 
                         number of slots allocated for performances. Therefore, the selection of the performances 
-                        will be at the sole discretion of the Board of Directors of NOLA Holi.
+                        will be at the sole discretion of the Executive Committee of NOLA Holi.
                     </p>
                     <p style="color: var(--text-light); line-height: 1.8; font-size: 1.1rem;">
                         <strong style="color: var(--mardi-gras-purple);">Important:</strong> Please fill follow instructions below and fill one form per performance (whether you are an individual or a group).
@@ -198,7 +198,7 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
                         <div>
                             <h4 style="color: var(--mardi-gras-green); font-size: 1.3rem; margin-bottom: 10px;">Review & Selection</h4>
                             <p style="color: var(--text-light); line-height: 1.8;">
-                                Our Board of Directors reviews all applications and selects performances based on 
+                                Our Executive Committee reviews all applications and selects performances based on 
                                 available slots, diversity of styles, and alignment with our mission.
                             </p>
                         </div>
