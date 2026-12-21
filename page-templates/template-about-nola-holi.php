@@ -138,8 +138,23 @@ get_header();
                             <div style="font-size: 3rem; font-weight: 700; color: var(--mardi-gras-gold);">2026</div>
                         </div>
                         <div style="flex: 1;">
-                            <h3 class="text-gold" style="font-size: 1.5rem; margin-bottom: 10px;">Looking Ahead</h3>
+                            <h3 class="text-gold" style="font-size: 1.5rem; margin-bottom: 10px;">Going Big</h3>
                             <p style="color: var(--text-light); line-height: 1.8;">
+                                Gina Jagtiani and Ruchi Sus joined our team, and with their energy and leadership NOLA Holi 
+                                ramped up in a big way: a bigger stage, more performers, and more sponsors than ever before, 
+                                making it our biggest celebration yet.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 30px; align-items: start;">
+                        <div style="min-width: 120px; text-align: center;">
+                            <div style="font-size: 3rem; font-weight: 700; color: var(--mardi-gras-purple);">2027</div>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="text-green" style="font-size: 1.5rem; margin-bottom: 10px;">A New Home</h3>
+                            <p style="color: var(--text-light); line-height: 1.8;">
+                                On March 21, 2027, NOLA Holi moves to The Plaza @ Audubon Aquarium on the riverfront. 
                                 We continue to build on Michelle's vision, creating an even more spectacular celebration 
                                 that brings together New Orleans' diverse communities in a riot of color, music, and joy.
                             </p>
