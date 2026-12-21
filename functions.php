@@ -53,6 +53,34 @@ function nolaholi_setup() {
 add_action('after_setup_theme', 'nolaholi_setup');
 
 /**
+ * Set the browser tab title independently of the Site Title setting
+ * (Site Title is also printed in the page header, so it is kept short or blank to save space)
+ */
+function nolaholi_document_title_parts($parts) {
+    $is_staging = (strpos(home_url('/'), 'staging') !== false);
+    $site = 'NOLA Holi Festival' . ($is_staging ? ' (Staging)' : '');
+    
+    if (is_front_page()) {
+        $parts['title'] = $site;
+        $parts['tagline'] = 'Festival of Colors in New Orleans';
+        unset($parts['site']);
+    } else {
+        $parts['site'] = $site;
+    }
+    
+    return $parts;
+}
+add_filter('document_title_parts', 'nolaholi_document_title_parts');
+
+/**
+ * Use an en dash between the parts of the browser tab title
+ */
+function nolaholi_document_title_separator($separator) {
+    return '–';
+}
+add_filter('document_title_separator', 'nolaholi_document_title_separator');
+
+/**
  * Enqueue scripts and styles
  */
 function nolaholi_scripts() {
@@ -1444,7 +1472,7 @@ function nolaholi_open_graph_meta_tags() {
             $event_date,
             $location
         );
-    } elseif (is_singular()) {
+    } elseif (is_singular() && !is_page()) {
         global $post;
         $og_title = get_the_title();
         $og_url = get_permalink();
@@ -1517,6 +1545,14 @@ function nolaholi_open_graph_meta_tags() {
                 } else {
                     $og_description = sprintf('Learn more about %s at %s on %s.', $og_title, $location, $event_date);
                 }
+        }
+        
+        // Get featured image if available
+        if (has_post_thumbnail()) {
+            $thumbnail = wp_get_attachment_image_src(get_post_thumbnail_id(), 'large');
+            if ($thumbnail) {
+                $og_image = $thumbnail[0];
+            }
         }
     }
     
