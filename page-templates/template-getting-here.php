@@ -58,7 +58,7 @@ $apple_maps_url = 'https://maps.apple.com/?q=' . $maps_query;
                     <p>Garages and lots ring the Aquarium and Canal Street. The closest ones are expensive, and rates move with demand.</p>
                 </div>
                 <div class="getting-here-fact">
-                    <span class="getting-here-fact-icon" aria-hidden="true">🚫</span>
+                    <span class="getting-here-fact-icon" aria-hidden="true">💲</span>
                     <h3>Street parking is paid</h3>
                     <p>Street spaces in this area are metered and scarce on event days. Plan on a lot, transit, or a drop-off.</p>
                 </div>
