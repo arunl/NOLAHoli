@@ -47,7 +47,8 @@ A vibrant, custom WordPress theme designed for the NOLA Holi Festival celebratin
 10. **Organizers** - Board of Directors and team
 11. **Performers** - Performance application information
 12. **Gallery** - Photo/video galleries by year (Google Photos integration)
-13. **Contact** - Contact form and FAQ
+13. **Getting Here** - Directions, transit, ferry, parking, and drop-off for the Plaza
+14. **Contact** - Contact form and FAQ
 
 ### Theme Customizer Options
 - Event Date (drives dynamic year across site)

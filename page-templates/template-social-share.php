@@ -39,7 +39,7 @@ $sponsor_name = $presenting_sponsor ? $presenting_sponsor['name'] : '';
             <h2 class="sponsor-name"><?php echo esc_html($sponsor_name); ?></h2>
             <?php endif; ?>
             <h1 class="hero-title-large"><span class="cursive-text">NOLA Holi Festival <?php echo esc_html($event_year); ?></span></h1>
-            <p class="hero-event-info"><?php echo esc_html($event_date); ?> @ Washington Square Park</p>
+            <p class="hero-event-info"><?php echo esc_html($event_date); ?> @ <?php echo esc_html($event_location); ?></p>
         </div>
     </section>
     

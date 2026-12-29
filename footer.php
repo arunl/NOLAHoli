@@ -48,7 +48,7 @@
                     <strong>Date:</strong> <?php echo esc_html(get_theme_mod('nolaholi_event_date', 'March 7, 2026')); ?><br>
                     <strong>Rain Date:</strong> <?php echo esc_html(get_theme_mod('nolaholi_rain_date', 'March 8, 2026')); ?><br>
                     <strong>Time:</strong> <?php echo esc_html(get_theme_mod('nolaholi_event_time', 'TBD')); ?><br>
-                    <strong>Location:</strong> <?php echo esc_html(get_theme_mod('nolaholi_location', 'Washington Square Park, New Orleans')); ?>
+                    <strong>Location:</strong> <?php echo esc_html(get_theme_mod('nolaholi_location', 'Location TBD')); ?>
                 </p>
             </div>
             
@@ -88,6 +88,7 @@ function nolaholi_footer_menu_fallback() {
     echo '<li><a href="' . esc_url(home_url('/vendors/')) . '">Vendors</a></li>';
     echo '<li><a href="' . esc_url(home_url('/volunteers/')) . '">Volunteers</a></li>';
     echo '<li><a href="' . esc_url(home_url('/gallery/')) . '">Gallery</a></li>';
+    echo '<li><a href="' . esc_url(home_url('/getting-here/')) . '">Getting Here</a></li>';
     echo '<li><a href="' . esc_url(home_url('/contact/')) . '">Contact</a></li>';
     echo '</ul>';
 }

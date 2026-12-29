@@ -3579,3 +3579,207 @@ details[open] .check-arrow {
     font-size: 0.9rem;
     color: var(--text-light);
 }
+
+/* ===========================
+   Getting Here
+   =========================== */
+.getting-here-destination {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.getting-here-lead {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 16px;
+}
+
+.getting-here-address {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--dark-purple);
+    margin-bottom: 24px;
+}
+
+.getting-here-map-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.getting-here-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.getting-here-fact {
+    background: var(--white);
+    padding: 32px 24px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+}
+
+.getting-here-fact-icon {
+    display: block;
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+}
+
+.getting-here-fact h3 {
+    color: var(--mardi-gras-purple);
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.getting-here-fact p {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.getting-here-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.getting-here-option {
+    display: block;
+    background: var(--off-white);
+    padding: 32px 26px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: inherit;
+    border: 2px solid transparent;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.getting-here-option:hover,
+.getting-here-option:focus {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--mardi-gras-purple);
+    color: inherit;
+}
+
+.getting-here-option-icon {
+    display: block;
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+}
+
+.getting-here-option h3 {
+    color: var(--mardi-gras-purple);
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.getting-here-option-who {
+    color: var(--mardi-gras-green);
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.getting-here-option p:last-child {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.getting-here-jump {
+    background: var(--mardi-gras-gold);
+    padding: 16px 20px;
+}
+
+.getting-here-jump .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    justify-content: center;
+}
+
+.getting-here-jump a {
+    color: var(--dark-purple);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.getting-here-jump a:hover,
+.getting-here-jump a:focus {
+    text-decoration: underline;
+}
+
+.getting-here-detail {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.getting-here-detail .section-title,
+.getting-here-detail .section-divider {
+    text-align: center;
+}
+
+.getting-here-detail .section-divider {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.getting-here-detail p,
+.getting-here-detail li {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.getting-here-detail ul {
+    padding-left: 1.2rem;
+    margin: 20px 0;
+}
+
+.getting-here-detail li {
+    margin-bottom: 10px;
+}
+
+.getting-here-detail a {
+    color: var(--mardi-gras-purple);
+    font-weight: 600;
+}
+
+.info-item-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.info-item-link:hover .info-value,
+.info-item-link:focus .info-value {
+    text-decoration: underline;
+}
+
+.getting-here-teaser {
+    max-width: 800px;
+    margin: 40px auto 0;
+    text-align: center;
+}
+
+.getting-here-teaser p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+    .getting-here-options,
+    .getting-here-facts {
+        grid-template-columns: 1fr;
+    }
+}

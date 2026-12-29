@@ -10,6 +10,7 @@ get_header();
 
 // Get event year from theme customizer
 $event_date = get_theme_mod('nolaholi_event_date', '');
+$event_time = get_theme_mod('nolaholi_event_time', '');
 $event_location= get_theme_mod('nolaholi_location', 'TBD');
 $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
 ?>
@@ -278,9 +279,18 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
                             When is NOLA Holi <?php echo esc_html($event_year); ?>?
                         </h4>
                         <p style="color: var(--text-light); line-height: 1.8;">
-                            NOLA Holi <?php echo esc_html($event_year); ?> is scheduled for <strong><?php echo esc_html(get_theme_mod('nolaholi_event_date', 'TBD')); ?></strong>, 
-                            with a rain date of <strong><?php echo esc_html(get_theme_mod('nolaholi_rain_date', 'March 8, 2026')); ?></strong>. 
-                            Specific times will be announced closer to the event date.
+                            NOLA Holi <?php echo esc_html($event_year); ?> is scheduled for <strong><?php echo esc_html(get_theme_mod('nolaholi_event_date', 'TBD')); ?></strong><?php echo $event_time ? ', ' . esc_html($event_time) : ''; ?>, 
+                            with a rain date of <strong><?php echo esc_html(get_theme_mod('nolaholi_rain_date', 'TBD')); ?></strong>.
+                        </p>
+                    </div>
+                    
+                    <div style="background: var(--off-white); padding: 30px; border-radius: 10px;">
+                        <h4 style="color: var(--mardi-gras-green); margin-bottom: 10px; font-size: 1.2rem;">
+                            Where is NOLA Holi <?php echo esc_html($event_year); ?>?
+                        </h4>
+                        <p style="color: var(--text-light); line-height: 1.8;">
+                            The festival is at <strong><?php echo esc_html($event_location); ?></strong>, 1 Canal Street.
+                            See <a href="<?php echo esc_url(home_url('/getting-here/')); ?>">Getting Here</a> for streetcar, ferry, parking, and drop-off options.
                         </p>
                     </div>
                     
