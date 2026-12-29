@@ -39,11 +39,11 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
             <div class="info-label">Time</div>
             <div class="info-value"><?php echo esc_html(get_theme_mod('nolaholi_event_time', 'TBD')); ?></div>
         </div>
-        <div class="info-item">
+        <a class="info-item info-item-link" href="<?php echo esc_url(home_url('/getting-here/')); ?>">
             <div class="info-icon">📍</div>
             <div class="info-label">Location</div>
             <div class="info-value"><?php echo esc_html(get_theme_mod('nolaholi_location', 'TBD')); ?></div>
-        </div>
+        </a>
         <div class="info-item">
             <div class="info-icon">🌧️</div>
             <div class="info-label">Rain Date</div>
@@ -143,7 +143,7 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
                 <div class="feature-icon">🎪</div>
                 <h3 class="feature-title">Holi Festival</h3>
                 <p class="feature-description">
-		Celebrate at <?php $event_location; ?> with live performances, authentic Indian food, local vendors, 
+		Celebrate at <?php echo esc_html($event_location); ?> with live performances, authentic Indian food, local vendors, 
                     and massive color throws! Fun for the whole family with music, dance, and culture.
                 </p>
                 <a href="<?php echo esc_url(home_url('/festival/')); ?>" class="btn btn-secondary mt-2">Festival Details</a>

@@ -1521,6 +1521,9 @@ function nolaholi_open_graph_meta_tags() {
             case 'festival':
                 $og_description = sprintf('Join us for the NOLA Holi Festival on %s at %s. Food, music, dancing, and colors!', $event_date, $location);
                 break;
+            case 'getting-here':
+                $og_description = sprintf('How to get to NOLA Holi at %s, 1 Canal Street. Streetcar, bus, ferry, parking, and drop-off options.', $location);
+                break;
             case 'parade':
                 $og_description = sprintf('Experience the colorful NOLA Holi Parade on %s. A spectacular celebration through the streets!', $event_date);
                 break;

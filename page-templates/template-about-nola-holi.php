@@ -7,6 +7,10 @@
  */
 
 get_header();
+
+$event_date = get_theme_mod('nolaholi_event_date', '');
+$event_location = get_theme_mod('nolaholi_location', 'Location TBD');
+$event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
 ?>
 
 <main id="primary" class="site-main">
@@ -149,12 +153,12 @@ get_header();
                     
                     <div style="display: flex; gap: 30px; align-items: start;">
                         <div style="min-width: 120px; text-align: center;">
-                            <div style="font-size: 3rem; font-weight: 700; color: var(--mardi-gras-purple);">2027</div>
+                            <div style="font-size: 3rem; font-weight: 700; color: var(--mardi-gras-purple);"><?php echo esc_html($event_year); ?></div>
                         </div>
                         <div style="flex: 1;">
                             <h3 class="text-green" style="font-size: 1.5rem; margin-bottom: 10px;">A New Home</h3>
                             <p style="color: var(--text-light); line-height: 1.8;">
-                                On March 21, 2027, NOLA Holi moves to The Plaza @ Audubon Aquarium on the riverfront. 
+                                On <?php echo esc_html($event_date ? $event_date : 'the upcoming festival date'); ?>, NOLA Holi moves to <?php echo esc_html($event_location); ?> on the riverfront. 
                                 We continue to build on Michelle's vision, creating an even more spectacular celebration 
                                 that brings together New Orleans' diverse communities in a riot of color, music, and joy.
                             </p>

@@ -56,11 +56,11 @@ $event_year = $event_date ? date('Y', strtotime($event_date)) : date('Y');
             <div class="info-label">Time</div>
             <div class="info-value"><?php echo esc_html(get_theme_mod('nolaholi_event_time', 'TBD')); ?></div>
         </div>
-        <div class="info-item">
+        <a class="info-item info-item-link" href="<?php echo esc_url(home_url('/getting-here/')); ?>">
             <div class="info-icon">📍</div>
             <div class="info-label">Location</div>
             <div class="info-value"><?php echo $event_location; ?></div>
-        </div>
+        </a>
         <div class="info-item">
             <div class="info-icon">🌧️</div>
             <div class="info-label">Rain Date</div>

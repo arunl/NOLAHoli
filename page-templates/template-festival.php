@@ -17,7 +17,7 @@ $event_location = get_theme_mod('nolaholi_location', 'Location TBD');
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1 class="hero-title">Holi Festival</h1>
-            <p class="hero-subtitle">A Day of Music, Food, and Color in French Quarter, New Orleans</p>
+            <p class="hero-subtitle">A Day of Music, Food, and Color on the New Orleans Riverfront</p>
         </div>
     </section>
     
@@ -275,27 +275,14 @@ $event_location = get_theme_mod('nolaholi_location', 'Location TBD');
         <div class="container">
             <h2 class="section-title text-center">Getting to the Festival</h2>
             <div class="section-divider"></div>
-            
-            <div style="max-width: 800px; margin: 40px auto 0;">
-                <div style="text-align: center; margin-bottom: 40px;">
-		<h3 class="text-green" style="font-size: 1.8rem; margin-bottom: 15px;"> <?php echo $event_location; ?></h3>
-                    <p style="font-size: 1.1rem; color: var(--text-light); line-height: 1.8;">
-                        Located along the riverside in the French Quarter
-                    </p>
-                </div>
-                
-                <div style="background: var(--off-white); padding: 40px; border-radius: 15px;">
-                    <h4 style="color: var(--mardi-gras-purple); margin-bottom: 20px; font-size: 1.3rem;">
-                        Transportation Options
-                    </h4>
-                    <ul style="color: var(--text-light); line-height: 2; font-size: 1.05rem;">
-                        <li><strong>Walk/Bike:</strong> If you're in the French Quarter or Marigny, walking or biking is easiest</li>
-                        <li><strong>Streetcar:</strong> Take the Rampart-St. Claude Streetcar line</li>
-			<li><strong>Rideshare:</strong> Uber/Lyft drop-off at <?php echo $event_location; ?></li>
-                        <li><strong>Parking:</strong> Limited street parking available; arrive early or use nearby paid lots</li>
-                        <li><strong>Public Transit:</strong> RTA bus lines serve the area</li>
-                    </ul>
-                </div>
+
+            <div class="getting-here-teaser">
+                <h3 class="text-green" style="font-size: 1.8rem; margin-bottom: 15px;"><?php echo esc_html($event_location); ?></h3>
+                <p>
+                    The Plaza sits at 1 Canal Street, beside the Audubon Aquarium and the Canal Street ferry.
+                    Paid lots are nearby, street parking is paid, and streetcar, bus, and ferry all stop at the foot of Canal.
+                </p>
+                <a href="<?php echo esc_url(home_url('/getting-here/')); ?>" class="btn btn-primary">Getting Here</a>
             </div>
         </div>
     </section>
@@ -307,7 +294,7 @@ $event_location = get_theme_mod('nolaholi_location', 'Location TBD');
                 <h2 class="section-title">Join Us at the Festival!</h2>
                 <div class="section-divider"></div>
                 <p style="font-size: 1.1rem; color: var(--text-light); line-height: 1.8; margin-bottom: 30px;">
-		Whether you join the parade or come straight to the festival, <?php echo $event_location; ?>is where 
+		Whether you join the parade or come straight to the festival, <?php echo $event_location; ?> is where
                     the magic happens. Bring your friends, family, and your spirit of celebration!
                 </p>
                 <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">

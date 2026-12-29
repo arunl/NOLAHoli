@@ -234,6 +234,21 @@ $sponsor_name = $presenting_sponsor ? $presenting_sponsor['name'] : '';
         </div>
     </section>
     
+    <!-- Getting Here -->
+    <section class="content-section bg-light">
+        <div class="container">
+            <div class="getting-here-teaser">
+                <h2 class="section-title">Getting Here</h2>
+                <div class="section-divider"></div>
+                <p>
+                    <?php echo esc_html($event_location); ?> is at 1 Canal Street.
+                    Paid lots are nearby, street parking is paid, and streetcar, bus, and the Canal Street ferry all stop at the foot of Canal.
+                </p>
+                <a href="<?php echo esc_url(home_url('/getting-here/')); ?>" class="btn btn-primary">Directions, Transit, and Parking</a>
+            </div>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="content-section bg-purple text-white" style="padding: 50px 20px;">
         <div class="container">
